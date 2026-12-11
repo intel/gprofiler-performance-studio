@@ -211,5 +211,5 @@ curl -v "https://gprofiler.example.com/api/flamegraph/download_svg?..."
 
 - [FastAPI Behind a Proxy Documentation](https://fastapi.tiangolo.com/advanced/behind-a-proxy/)
 - [Nginx Proxy Module Documentation](http://nginx.org/en/docs/http/ngx_http_proxy_module.html)
-- [Gunicorn Proxy Settings](https://docs.gunicorn.org/en/stable/settings.html#forwarded-allow-ips)
+- [Gunicorn Proxy Settings](https://gunicorn.org/reference/settings/#forwarded_allow_ips)
 - [Mozilla Mixed Content Documentation](https://developer.mozilla.org/en-US/docs/Web/Security/Mixed_content)
